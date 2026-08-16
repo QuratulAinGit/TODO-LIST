@@ -1,0 +1,62 @@
+.todo-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 18px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.todo-input__mark {
+  font-family: var(--font-display);
+  font-size: 20px;
+  color: var(--brass);
+  width: 20px;
+  text-align: center;
+}
+
+.todo-input__field {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: var(--ink);
+  padding: 6px 0;
+}
+
+.todo-input__field::placeholder {
+  color: var(--ink-faint);
+  font-style: italic;
+}
+
+.todo-input__field:focus {
+  outline: none;
+}
+
+.todo-input__submit {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--ink);
+  color: var(--paper);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 2px;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.todo-input__submit:hover:not(:disabled) {
+  background: var(--ink-soft);
+}
+
+.todo-input__submit:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.todo-input__submit:disabled {
+  background: var(--rule-strong);
+  color: var(--ink-faint);
+  cursor: not-allowed;
+}

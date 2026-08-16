@@ -1,0 +1,43 @@
+.ledger-sheet {
+  width: 100%;
+  max-width: 640px;
+  background: var(--paper-raised);
+  border: 1px solid var(--rule-strong);
+  border-top: 6px solid var(--ink);
+  border-radius: 2px;
+  box-shadow: 0 30px 60px -30px var(--shadow), 0 2px 0 var(--rule);
+  padding: 48px 48px 32px;
+  position: relative;
+}
+
+.ledger-sheet::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 88px;
+  width: 1px;
+  height: 100%;
+  background: var(--brass-soft);
+  opacity: 0.5;
+}
+
+.ledger-sheet__footer {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--rule);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--ink-faint);
+  text-align: center;
+}
+
+@media (max-width: 560px) {
+  .ledger-sheet {
+    padding: 32px 20px 24px;
+  }
+
+  .ledger-sheet::before {
+    left: 56px;
+  }
+}
